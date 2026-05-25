@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    image: log-analyzer:latest
+    ports:
+      - "8000:8000"
+    volumes:
+      - logdata:/data
+    restart: unless-stopped
+
+volumes:
+  logdata:

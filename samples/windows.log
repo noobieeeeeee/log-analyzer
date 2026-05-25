@@ -1,0 +1,26 @@
+Level	Date and Time	Source	Event ID	Task Category
+Warning	24-05-2026 13:28:01	Microsoft-Windows-WHEA-Logger	17	None	"A corrected hardware error has occurred.
+
+Component: PCI Express Root Port
+Error Source: Advanced Error Reporting (PCI Express)
+
+Primary Bus:Device:Function: 0x0:0x1C:0x5
+Secondary Bus:Device:Function: 0x0:0x0:0x0
+Primary Device Name:PCI\VEN_8086&DEV_9D15&SUBSYS_08291028&REV_F1
+Secondary Device Name:"
+Warning	24-05-2026 13:27:41	Microsoft-Windows-WHEA-Logger	17	None	"A corrected hardware error has occurred.
+
+Component: PCI Express Root Port
+Error Source: Advanced Error Reporting (PCI Express)
+
+Primary Bus:Device:Function: 0x0:0x1C:0x5
+Secondary Bus:Device:Function: 0x0:0x0:0x0
+Primary Device Name:PCI\VEN_8086&DEV_9D15&SUBSYS_08291028&REV_F1
+Secondary Device Name:"
+Error	24-05-2026 13:27:38	Microsoft-Windows-Kernel-Power	41	None	"The system has rebooted without cleanly shutting down first."
+Information	24-05-2026 13:27:15	Microsoft-Windows-WHEA-Logger	17	None	"A corrected hardware error has occurred.
+
+Component: Memory
+Error Source: Machine Check Exception
+
+Primary Device Name:Memory Error"

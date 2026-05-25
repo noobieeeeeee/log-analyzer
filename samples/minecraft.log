@@ -1,0 +1,23 @@
+[10:23:45] [Server thread/INFO]: Starting minecraft server version 1.20.1
+[10:23:45] [Server thread/INFO]: Loading properties
+[10:23:46] [Server thread/INFO]: Default game type: SURVIVAL
+[10:23:46] [Server thread/INFO]: Generating keypair
+[10:23:47] [Server thread/INFO]: Starting Minecraft server on *:25565
+[10:23:48] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[10:23:48] [Server thread/INFO]: Preparing level "world"
+[10:23:52] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[10:23:55] [Worker-Main-1/INFO]: Preparing spawn area: 64%
+[10:23:57] [Worker-Main-1/INFO]: Preparing spawn area: 100%
+[10:23:58] [Server thread/INFO]: Done (10.234s)! For help, type "help"
+[10:24:10] [Server thread/INFO]: Steve joined the game
+[10:24:12] [Server thread/INFO]: Steve[/127.0.0.1:54321] logged in
+[10:24:35] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3210ms behind
+[10:24:45] [Server thread/INFO]: <Steve> hello world
+[10:25:02] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to plugin SomeMod
+[10:25:02] [Server thread/ERROR]: java.lang.NullPointerException: null
+[10:25:18] [Server thread/INFO]: Steve has made the advancement [Stone Age]
+[10:25:30] [Server thread/WARN]: Steve moved too quickly!
+[10:25:45] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'
+[10:26:00] [Server thread/INFO]: Steve lost connection: Disconnected
+[10:26:00] [Server thread/INFO]: Steve left the game
+[10:26:15] [Server thread/INFO]: Stopping server

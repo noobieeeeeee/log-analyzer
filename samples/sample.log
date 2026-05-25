@@ -1,0 +1,43 @@
+2025-05-23 10:01:12,341 INFO  app.main starting application v1.4.2
+2025-05-23 10:01:12,512 INFO  app.db connected to database host=db-1 pool_size=20
+2025-05-23 10:01:12,790 INFO  app.cache redis connection established host=cache-1
+2025-05-23 10:01:13,001 INFO  app.api server listening on 0.0.0.0:8000
+2025-05-23 10:01:15,103 DEBUG app.cache cache miss for key=user:42
+2025-05-23 10:01:15,210 INFO  app.api request GET /users/42 status=200 took=98ms
+2025-05-23 10:01:16,302 DEBUG app.cache cache hit for key=session:abc123
+2025-05-23 10:01:16,410 INFO  app.api request GET /healthz status=200 took=2ms
+2025-05-23 10:01:18,001 WARNING app.api slow query took=842ms path=/reports/monthly
+2025-05-23 10:01:20,500 INFO  app.api request GET /api/items status=200 took=15ms
+2025-05-23 10:01:22,455 ERROR app.api unhandled exception: ConnectionError
+2025-05-23 10:01:22,456 ERROR app.api traceback at main.py:42 in handler
+2025-05-23 10:01:25,100 INFO  app.api request GET /healthz status=200 took=2ms
+2025-05-23 10:01:28,300 DEBUG app.scheduler running periodic task=metrics_flush
+2025-05-23 10:01:30,200 INFO  app.scheduler task=metrics_flush completed in 1820ms
+2025-05-23 10:01:33,500 WARNING app.api rate limit approaching for ip=10.0.0.15 hits=95/100
+2025-05-23 10:01:35,510 WARNING app.api rate limit approaching for ip=10.0.0.15 hits=98/100
+2025-05-23 10:01:36,000 ERROR app.api rate limit exceeded for ip=10.0.0.15
+2025-05-23 10:01:38,200 INFO  app.api request POST /login status=401 took=45ms ip=10.0.0.7
+2025-05-23 10:01:40,150 CRITICAL app.db database connection pool exhausted size=20 waiting=12
+2025-05-23 10:01:40,800 ERROR app.api request GET /users/list status=503 took=5000ms
+2025-05-23 10:01:41,000 INFO  app.db reconnecting to database
+2025-05-23 10:01:42,300 INFO  app.db reconnected pool_size=20
+2025-05-23 10:01:43,400 INFO  app.api request GET /users/list status=200 took=180ms
+2025-05-23 10:01:45,200 DEBUG app.cache cache eviction policy=lru evicted=14
+2025-05-23 10:01:48,100 INFO  app.api request POST /login status=200 took=120ms ip=10.0.0.7
+2025-05-23 10:01:50,000 INFO  app.api request GET /dashboard status=200 took=210ms
+2025-05-23 10:01:52,300 DEBUG app.cache cache miss for key=dashboard:user:7
+2025-05-23 10:01:55,500 INFO  app.api request GET /api/items?page=2 status=200 took=22ms
+2025-05-23 10:01:58,100 WARNING app.api deprecated endpoint hit path=/v1/legacy by=ip=10.0.0.7
+2025-05-23 10:02:01,000 DEBUG app.scheduler running periodic task=cleanup
+2025-05-23 10:02:05,200 ERROR app.scheduler task=cleanup failed: PermissionError on /var/log/app
+2025-05-23 10:02:05,201 ERROR app.scheduler traceback at scheduler.py:118 in run
+2025-05-23 10:02:08,400 INFO  app.api request GET /healthz status=200 took=2ms
+2025-05-23 10:02:10,500 INFO  app.api request POST /api/items status=201 took=58ms
+2025-05-23 10:02:13,700 DEBUG app.cache cache hit for key=user:42
+2025-05-23 10:02:15,800 WARNING app.api deprecated endpoint hit path=/v1/legacy by=ip=10.0.0.7
+2025-05-23 10:02:18,000 INFO  app.api request GET /api/items status=200 took=18ms
+2025-05-23 10:02:20,000 INFO  app.shutdown received SIGTERM, draining connections
+2025-05-23 10:02:20,500 INFO  app.api server stopped accepting new requests
+2025-05-23 10:02:22,300 INFO  app.db closing database connections
+2025-05-23 10:02:22,800 INFO  app.cache redis connection closed
+2025-05-23 10:02:23,000 INFO  app.main shutdown complete

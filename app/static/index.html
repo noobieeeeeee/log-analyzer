@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Log Analyzer</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Log Analyzer</h1>
+    <p class="tagline">Upload a <code>.log</code> file, parse it, slice it.</p>
+  </header>
+  <main>
+    <section class="panel">
+      <h2>Upload</h2>
+      <form id="upload-form">
+        <input type="file" name="file" accept=".log,.txt,text/plain" required>
+        <label>Format
+          <select name="format">
+            <option value="auto">Auto-detect</option>
+            <option value="iso">ISO timestamp</option>
+            <option value="bracketed">Bracketed timestamp</option>
+            <option value="mc_thread">Minecraft (with thread)</option>
+            <option value="mc_simple">Minecraft (simple)</option>
+            <option value="time_level">Time + Level</option>
+            <option value="windows">Windows Event Viewer</option>
+          </select>
+        </label>
+        <button type="submit">Upload &amp; parse</button>
+        <span id="upload-status" class="muted"></span>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Past uploads</h2>
+      <div class="row">
+        <select id="upload-select">
+          <option value="">Select an upload…</option>
+        </select>
+        <button id="delete-upload" class="danger" disabled>Delete</button>
+      </div>
+      <div id="upload-meta" class="muted"></div>
+    </section>
+
+    <section class="panel" id="analysis" hidden>
+      <h2>Analysis</h2>
+
+      <div class="charts">
+        <div class="chart-box"><canvas id="chart-levels"></canvas></div>
+        <div class="chart-box wide"><canvas id="chart-timeline"></canvas></div>
+      </div>
+
+      <div class="filters">
+        <fieldset>
+          <legend>Levels</legend>
+          <div id="level-filters" class="level-filters"></div>
+        </fieldset>
+        <label>Search
+          <input type="search" id="filter-search" placeholder="text in message…">
+        </label>
+        <label>From
+          <input type="datetime-local" id="filter-from" step="1">
+        </label>
+        <label>To
+          <input type="datetime-local" id="filter-to" step="1">
+        </label>
+        <button id="apply-filters">Apply</button>
+        <button id="clear-filters" class="secondary">Clear</button>
+      </div>
+
+      <div id="entries-meta" class="muted"></div>
+      <div class="table-wrap">
+        <table id="entries-table">
+          <thead>
+            <tr><th>#</th><th>Time</th><th>Level</th><th>Message</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="pagination">
+        <button id="prev-page">‹ Prev</button>
+        <span id="page-info" class="muted"></span>
+        <button id="next-page">Next ›</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
